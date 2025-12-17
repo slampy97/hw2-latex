@@ -1,0 +1,9 @@
+version: "3.9"
+
+services:
+  hw2:
+    build: .
+    working_dir: /app/artifacts
+    volumes:
+      - .:/app
+    command: python make_artifact.py

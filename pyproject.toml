@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "latex-generator-hw2"
+version = "0.0.1"
+description = "Homework LaTeX generator: tables and images"
+requires-python = ">=3.9"
+dependencies = []
+
+[tool.setuptools]
+packages = ["latex"]

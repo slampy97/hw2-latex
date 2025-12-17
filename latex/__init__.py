@@ -1,0 +1,2 @@
+from .table_generation import generate_table
+from .make_tech import generate_tex_with_table_and_image
